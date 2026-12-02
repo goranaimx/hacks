@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gohighlevel": {
+      "command": "npx",
+      "args": ["-y", "@iflow-mcp/mastanley13-gohighlevel-mcp"],
+      "env": {
+        "GHL_API_KEY": "<TU_PIT>",
+        "GHL_LOCATION_ID": "<TU_LOCATION_ID>"
+      }
+    }
+  }
+}

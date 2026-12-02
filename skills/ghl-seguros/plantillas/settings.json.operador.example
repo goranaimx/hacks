@@ -1,0 +1,31 @@
+{
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": ["gohighlevel"],
+  "permissions": {
+    "deny": [
+      "mcp__gohighlevel__delete_contact",
+      "mcp__gohighlevel__delete_contact_note",
+      "mcp__gohighlevel__delete_contact_task",
+      "mcp__gohighlevel__delete_conversation",
+      "mcp__gohighlevel__delete_opportunity",
+      "mcp__gohighlevel__delete_location_tag",
+      "mcp__gohighlevel__bulk_update_contact_tags",
+      "mcp__gohighlevel__bulk_update_contact_business",
+      "mcp__gohighlevel__add_contact_to_workflow",
+      "mcp__gohighlevel__remove_contact_from_workflow",
+      "mcp__gohighlevel__add_contact_to_campaign",
+      "mcp__gohighlevel__remove_contact_from_campaign",
+      "mcp__gohighlevel__remove_contact_from_all_campaigns",
+      "mcp__gohighlevel__send_sms",
+      "mcp__gohighlevel__add_inbound_message",
+      "mcp__gohighlevel__add_outbound_call"
+    ],
+    "ask": [
+      "mcp__gohighlevel__send_email",
+      "mcp__gohighlevel__create_conversation",
+      "mcp__gohighlevel__update_contact",
+      "mcp__gohighlevel__upsert_contact",
+      "mcp__gohighlevel__create_contact"
+    ]
+  }
+}
