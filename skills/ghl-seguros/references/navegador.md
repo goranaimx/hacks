@@ -40,7 +40,7 @@ vuelve a la de agencia, verifica otra vez. Si una de las dos pruebas falla, no c
 | Carga lenta | Después de navegar, espera **~5 s** antes de leer o hacer clic |
 | Casi todo vive en iframes | Usa captura + `find` / `read_page`; haz clic en el centro de los elementos |
 | `get_page_text` no ve tablas | Para listas y tablas usa `read_page` o captura con zoom |
-| Rutas que no cargan por URL directa | Custom Fields y Opportunities & Pipelines: entra **desde el menú** Settings |
+| Rutas que a veces no cargan por URL directa | Si una ruta se queda en blanco, entra **desde el menú** Settings |
 | Confirmar un cambio | Nueva captura después de cada acción; no asumas que quedó |
 
 ## 5. Rutas útiles
@@ -53,13 +53,13 @@ Todas cuelgan de `https://<dominio-ghl>/v2/location/<ID>/`:
 | `settings/custom_values` | Custom values |
 | `settings/tags` | Etiquetas |
 | `settings/calendars` | Calendarios |
-| `settings/integrations/list` | Integraciones (Facebook/Instagram, Google) |
+| `settings/integrations/list` | Integraciones (Facebook/Instagram, Google); puede redirigir a `settings/lc-integrations` |
 | `settings/integrations/facebook-forms` | Mapeo de formularios de Lead Ads (verificar en su versión) |
 | `ai-agents/conversation-ai` | Bot de Conversation AI |
 | `settings/staff/team` | Usuarios (My Staff) |
 | `settings/company-billing/billing` | Facturación: **no tocar** |
-| Menú Settings → Custom Fields | Campos (entrar desde el menú) |
-| Menú Settings → Opportunities & Pipelines | Pipelines (entrar desde el menú) |
+| `settings/fields?tab=field` | Campos del contacto (o menú Settings → Custom Fields) |
+| `settings/pipeline` | Pipelines (o menú Settings → Opportunities & Pipelines) |
 
 ## 6. Constructor de workflows
 
@@ -121,3 +121,15 @@ un clic repetido en Save o Publish puede duplicar acciones.
    WhatsApp»).
 3. Actualiza el perfil local de la cuenta (IDs, estado de workflows, fecha).
 4. Cierra tu pestaña.
+
+## Herramientas del navegador y datos que cuestan trabajo sacar
+
+- Las herramientas `mcp__claude-in-chrome__*` pueden venir **diferidas**: cárgalas todas en una sola llamada de
+  ToolSearch (`select:mcp__claude-in-chrome__tabs_context_mcp,mcp__claude-in-chrome__navigate,mcp__claude-in-chrome__computer,mcp__claude-in-chrome__find,mcp__claude-in-chrome__read_page,mcp__claude-in-chrome__browser_batch,mcp__claude-in-chrome__tabs_close_mcp`).
+  Otras herramientas de navegador que no sean de Claude in Chrome no manejan su Chrome.
+- **IDs y links sin abrir editores:** el ID del calendario sale en la lista de calendarios (debajo del nombre) y su
+  link de reserva con el ícono de compartir/copiar de esa fila; el ID del formulario está en la URL cuando lo abres
+  en Sites → Forms (solo abrirlo no cambia nada; no guardes). Los IDs leídos de capturas con zoom se confirman
+  copiándolos o por API antes de usarlos (verificar).
+- **¿El calendario tiene asignado al agente?** Se ve en la pestaña de equipo/asignación al abrir el calendario;
+  revisar sin guardar.

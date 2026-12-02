@@ -27,7 +27,7 @@ Ruta: Settings › WhatsApp.
 
 | Paso | Detalle |
 |---|---|
-| Suscripción | WhatsApp de LeadConnector (costo mensual por subcuenta, más el costo por conversación de Meta) |
+| Suscripción | WhatsApp de LeadConnector: la pantalla de Settings → WhatsApp muestra un botón de pago y suscripción antes de conectar (costo mensual por subcuenta más el costo por conversación de Meta). Quién lo paga lo decide el agente o su agencia: no lo actives tú ni des precios |
 | Embedded Signup | Con un número que **no esté activo en la app de WhatsApp** (ni normal ni Business). Si el agente usa su número personal, hay que migrarlo o usar otro |
 | Nombre para mostrar | Parecido al nombre del negocio, o Meta lo rechaza |
 | Verificación del negocio en Meta | Sin verificar, Meta limita cuántas conversaciones nuevas inicia el negocio al día |

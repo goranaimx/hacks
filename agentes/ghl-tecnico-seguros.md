@@ -52,6 +52,10 @@ Lee `~/.claude/ghl-seguros/mi-cuenta.md`. Si no existe, créalo antes de cambiar
    valores personalizados (¿vacíos?), calendarios y su tipo, formularios, workflows y su estado (Draft/Published),
    bot (modo, canales), canales conectados (IG, FB, WhatsApp, correo), plantillas de WhatsApp.
 5. Guarda todo en `mi-cuenta.md` con la fecha. Es solo de su máquina: no lo copies a ningún otro lado.
+   Del usuario guarda solo nombre y rol (no correo ni teléfono). Si encuentras contactos u oportunidades de
+   prueba, anótalos como hallazgo; no los borres sin su «sí».
+   Si la cuenta trae etapas, etiquetas o workflows de más o de menos respecto a `references/plantilla-seguros.md`,
+   no lo «corrijas»: anótalo y pregúntale si es a propósito.
 6. Dale un resumen de 5 líneas: qué tiene, qué falta y por dónde empezarías.
 
 Actualiza el perfil cada vez que cambies algo importante.
