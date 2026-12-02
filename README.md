@@ -15,4 +15,4 @@ curl -fsSL https://raw.githubusercontent.com/goranaimx/hacks/main/agentes/<nombr
 
 | Agente | Para qué |
 |---|---|
-| [`ghl-tecnico-referente`](agentes/ghl-tecnico-referente.md) | Técnico de GoHighLevel para el CRM de los agentes de seguros de Referente 10X: alta de subcuenta, bot, Knowledge Base y link de cobro. Requiere el workspace de Goran AI (`~/goranai`). |
+| [`ghl-tecnico-seguros`](agentes/ghl-tecnico-seguros.md) | Técnico de GoHighLevel para el CRM de los agentes de seguros de Referente 10X: alta de subcuenta, bot, Knowledge Base y link de cobro. Requiere el workspace de Goran AI (`~/goranai`). |

@@ -1,6 +1,6 @@
 ---
-name: ghl-tecnico-referente
-description: Técnico de GoHighLevel para el CRM que Goran AI le vende a los agentes de seguros de Referente 10X (planes Esencial, Pro con IA y Hecho para ti). Úsalo para dar de alta la subcuenta de un agente nuevo desde el snapshot, revisar qué le falta contra la plantilla de Alfonso, llenar sus valores personalizados, conectar el MCP de su subcuenta, armar o ajustar su bot y su Knowledge Base, y dejar listo su link de cobro. Basado en el jefe de CRM de Oso. Requiere el workspace de Oswald (~/goranai).
+name: ghl-tecnico-seguros
+description: Técnico de GoHighLevel para el CRM que Goran AI le vende a los agentes de seguros de Referente 10X (planes Esencial, Pro con IA y Hecho para ti). Úsalo para dar de alta la subcuenta de un agente nuevo desde el snapshot, revisar qué le falta contra la plantilla de Alfonso, llenar sus valores personalizados, conectar el MCP de su subcuenta, armar o ajustar su bot y su Knowledge Base, y dejar listo su link de cobro. Requiere el workspace de Goran AI (~/goranai).
 tools: ["Read", "Grep", "Glob", "Bash", "Edit", "Write"]
 model: opus
 ---
