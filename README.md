@@ -8,7 +8,7 @@ Aquí no van tokens, contraseñas ni IDs internos: cada agente los lee del works
 
 ```bash
 mkdir -p ~/.claude/agents
-curl -fsSL https://raw.githubusercontent.com/goranaimx/claude-agentes/main/agentes/<nombre>.md -o ~/.claude/agents/<nombre>.md
+curl -fsSL https://raw.githubusercontent.com/goranaimx/hacks/main/agentes/<nombre>.md -o ~/.claude/agents/<nombre>.md
 ```
 
 ## Agentes
